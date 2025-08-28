@@ -1,0 +1,13 @@
+{
+  "name": "level-4-supermarket-api",
+  "version": "1.0.0",
+  "description": "Supermarket API for Level 4 assignment",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql": "^2.18.1"
+  }
+}
